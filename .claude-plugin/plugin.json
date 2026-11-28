@@ -8,5 +8,16 @@
     "homepage":  "https://backlinkvigil.com",
     "repository":  "https://github.com/vidur-sudo/Backlinkvigil",
     "license":  "Proprietary",
-    "privacyPolicyUrl":  "https://backlinkvigil.com/privacy"
+    "privacyPolicyUrl":  "https://backlinkvigil.com/privacy",
+    "keywords":  [
+                     "backlink monitoring",
+                     "backlink checker",
+                     "SEO",
+                     "link building",
+                     "backlink analysis",
+                     "backlink alerts",
+                     "link monitoring"
+                 ],
+    "supportUrl":  "https://backlinkvigil.com/",
+    "documentationUrl":  "https://github.com/vidur-sudo/backlink-vigil-claude-plugin#readme"
 }
