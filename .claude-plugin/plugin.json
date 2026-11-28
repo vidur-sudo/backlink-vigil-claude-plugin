@@ -1,11 +1,12 @@
 {
-  "name": "backlink-vigil",
-  "version": "1.0.0",
-  "description": "Monitor backlinks, investigate missing links, review backlink changes, and analyze link-building performance using Backlink Vigil.",
-  "author": {
-    "name": "Backlink Vigil"
-  },
-  "homepage": "https://backlinkvigil.com",
-  "repository": "https://github.com/vidur-sudo/Backlinkvigil",
-  "license": "Proprietary"
+    "name":  "backlink-vigil",
+    "version":  "1.0.0",
+    "description":  "Monitor backlinks, investigate missing links, review backlink changes, and analyze link-building performance using Backlink Vigil.",
+    "author":  {
+                   "name":  "Backlink Vigil"
+               },
+    "homepage":  "https://backlinkvigil.com",
+    "repository":  "https://github.com/vidur-sudo/Backlinkvigil",
+    "license":  "Proprietary",
+    "privacyPolicyUrl":  "https://backlinkvigil.com/privacy"
 }
